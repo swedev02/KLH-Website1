@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# Installers are ~150 MB each (over GitHub's 100 MB limit). They are served
+# from GitHub Releases, so keep local copies out of git and the site build.
+*.exe
+*.dmg
+*.zip
+
+# Local editor/tool settings
+.claude/
