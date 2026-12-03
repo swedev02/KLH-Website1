@@ -1,5 +1,5 @@
 import { Mail } from 'lucide-react';
-import logoUrl from '../assets/klh-logo.png';
+import logoUrl from '../assets/klh-logo.webp';
 import { isDownloadReady, isEmailReady, site, type PlatformId } from '../config/site';
 
 function FooterDownload({ id }: { id: PlatformId }) {
@@ -25,7 +25,7 @@ export function Footer() {
       <div className="container footer-grid">
         <div className="footer-brand">
           <span className="footer-logo">
-            <img src={logoUrl} alt={`${site.university}, ${site.campus}`} width={110} height={50} loading="lazy" />
+            <img src={logoUrl} alt={`${site.university}, ${site.campus}`} width={100} height={44} loading="lazy" />
           </span>
           <p>
             <strong>{site.fullName}</strong>

@@ -12,14 +12,31 @@
     <link rel="icon" type="image/png" href="./favicon.png" />
     <link rel="apple-touch-icon" href="./app-icon.png" />
 
+    <!-- Link preview (WhatsApp, LinkedIn, X, Facebook, Teams…). The image is public/og-image.jpg, 1200×630.
+         __SITE_URL__ is filled in at build time: see vite.config.ts. -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="KLH Lecture Studio 2.0" />
+    <meta property="og:site_name" content="KLH Lecture Studio" />
+    <meta property="og:title" content="KLH Lecture Studio 2.0 — KLH University" />
     <meta
       property="og:description"
+      content="Record, edit, caption and live-stream lectures in one desktop application for KLH University faculty. Download for Windows or macOS."
+    />
+    <meta property="og:image" content="__SITE_URL__/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="KLH University, Aziznagar Campus logo" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="KLH Lecture Studio 2.0 — KLH University" />
+    <meta
+      name="twitter:description"
       content="Record, edit, caption and live-stream lectures in one desktop application for KLH University faculty."
     />
-    <meta property="og:image" content="./app-icon.png" />
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:image" content="__SITE_URL__/og-image.jpg" />
+    <!-- needs-site-url -->
+    <meta property="og:url" content="__SITE_URL__/" />
+    <link rel="canonical" href="__SITE_URL__/" />
+    <!-- /needs-site-url -->
 
     <script type="application/ld+json">
       {

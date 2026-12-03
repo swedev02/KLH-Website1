@@ -47,7 +47,12 @@ export const site = {
   fullName: 'KLH Lecture Studio 2.0',
   university: 'KLH University',
   campus: 'Aziznagar Campus',
-  /** Public address of this website, used for SEO tags. Leave empty if unknown. */
+  /**
+   * Public address of this website, e.g. 'https://lecturestudio.klh.edu.in'.
+   * Link previews (the logo card shown when the link is shared) need it.
+   * On Vercel it can stay empty: the production address is picked up automatically.
+   * Set it when using a custom domain or another host, then rebuild.
+   */
   siteUrl: '',
 
   support: {

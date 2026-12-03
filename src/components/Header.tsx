@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import logoUrl from '../assets/klh-logo.png';
+import logoUrl from '../assets/klh-logo.webp';
 import { site } from '../config/site';
 
 const links = [
@@ -33,7 +33,7 @@ export function Header() {
     <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
       <div className="container header-inner">
         <a href="#top" className="brand" aria-label={`${site.fullName} — back to top`}>
-          <img src={logoUrl} alt="" width={74} height={34} />
+          <img src={logoUrl} alt="" width={77} height={34} />
           <span className="brand-text">
             <span className="brand-name">Lecture Studio</span>
             <span className="brand-version">Version {site.version}</span>
